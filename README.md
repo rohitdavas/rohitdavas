@@ -1,36 +1,70 @@
-![GitHub followers](https://img.shields.io/github/followers/rohitdavas?style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/rohitdavas?style=social)
+<a href="https://rohitdavas.github.io/">
+  <img src="header.svg" width="100%" alt="Rohit Kumar. I teach machines to see movement and humans to read." />
+</a>
 
-### Hi there 👋, I'm Rohit Kumar
+I'm an AI engineer at [Captury](https://captury.com/) in Germany, building vision models for markerless motion tracking: from data generation and training through to production. Before that, IIT Jammu.
 
-I'm an AI engineer, graduated from IIT Jammu India and currently in Germany...
+<p align="center">
+  <a href="https://rohitdavas.github.io/"><img src="btn-website.svg" width="180" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/rohitdavas/"><img src="btn-linkedin.svg" width="180" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/rohitdavas"><img src="btn-x.svg" width="180" alt="X / Twitter" /></a>
+</p>
 
-- 🔭 I’m currently working with Captury, developing hand tracking technology, python bindings, having fun with a realtime markerless motion capture system. I play around with unity / unreal engine to create cool demos using live tracking. I also work on c++ software and contribute to the core software. A major contribution - developement of python library using Python C API. 
-- 📫 How to reach me:
-    - (best) [![Linkedin Connect: @rohitdavas](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rohitdavas)
-    - [![Twitter Follow: @rohitdavas](https://img.shields.io/twitter/follow/rohitdavas?style=social)](https://twitter.com/rohitdavas)
-    
-- 😄 Pronouns: he/him
-- Currently ( @May 2023 ) 
-  - learning LLMs, hugging face.
-  - kaggle 
-  - neuroscience 
-- Looking for
-  - Running together 🏃🏽‍♂️
-  - Teaching / creating course content ( academic related to AI / Rust ) 
-<!--
-**rohitdavas/rohitdavas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>&nbsp;</p>
 
-Here are some ideas to get you started:
+<img src="h-try.svg" width="100%" alt="Things you can try" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>&nbsp;</p>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=rohitdavas&count_private=true&show_icons=true&theme=react)
+<p align="center">
+  <a href="https://rohitdavas.github.io/lull/"><img src="card-lull.svg" width="49%" alt="Lull: a quiet EPUB and Markdown reader that picks up where you left off. No account, works offline. Open Lull." /></a>
+  <a href="https://rohitdavas.github.io/ai-book-translator-audiobooks/app/"><img src="card-translator.svg" width="49%" alt="AI Book Translator and Audiobooks: ebooks from 102 languages into English, then audiobooks, with open models on your own computer. Open the app." /></a>
+</p>
+
+<p>&nbsp;</p>
+
+<p align="center">Code: <a href="https://github.com/rohitdavas/lull">Lull</a> · <a href="https://github.com/rohitdavas/ai-book-translator-audiobooks">Translator</a></p>
+
+<p>&nbsp;</p>
+
+<img src="h-work.svg" width="100%" alt="At work" />
+
+<p>&nbsp;</p>
+
+<img src="work.svg" width="100%" alt="Hand tracking from low-resolution images, instrument tracking for guitar and violin, full body tracking, and vision data generation with diffusion models and Blender simulation" />
+
+<p>&nbsp;</p>
+
+<img src="h-off.svg" width="100%" alt="Off the clock" />
+
+<p>&nbsp;</p>
+
+<a href="https://rohitdavas.github.io/books/">
+  <img src="murakami.svg" width="100%" alt="Fan of Haruki Murakami. Kafka on the Shore, Norwegian Wood, South of the Border West of the Sun, The Wind-Up Bird Chronicle, Men Without Women, and now reading After Dark." />
+</a>
+
+<p>&nbsp;</p>
+
+<img src="outside.svg" width="100%" alt="Running, cycling, hiking, reading, travel, yoga, beach, food, socials and coffee" />
+
+<p>&nbsp;</p>
+
+<p align="center"><a href="https://rohitdavas.github.io/books/">See my whole bookshelf →</a></p>
+
+<p>&nbsp;</p>
+
+<img src="h-research.svg" width="100%" alt="Research" />
+
+<p>&nbsp;</p>
+
+<a href="https://github.com/rohitdavas/Smart-data">
+  <img src="research.svg" width="100%" alt="Location privacy with smart data agents, published at AINA '21 and IEEE SSCI '20. Code on GitHub." />
+</a>
+
+<p>&nbsp;</p>
+
+<img src="h-tools.svg" width="100%" alt="Toolbox" />
+
+<p>&nbsp;</p>
+
+<img src="toolbox.svg" width="100%" alt="PyTorch, TensorFlow, computer vision, synthetic data, diffusion models, Python, C++, Docker, Linux, Git, Blender, Unreal Engine, Unity" />

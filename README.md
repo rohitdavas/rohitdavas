@@ -1,5 +1,5 @@
 <a href="https://rohitdavas.github.io/">
-  <img src="header.svg" width="100%" alt="Rohit Kumar. I teach machines to see movement and humans to read." />
+  <img src="header.svg" width="100%" alt="Rohit Davas. I teach machines to see movement and humans to read." />
 </a>
 
 I'm an AI engineer at [Captury](https://captury.com/) in Germany, building vision models for markerless motion tracking: from data generation and training through to production. Before that, IIT Jammu.
